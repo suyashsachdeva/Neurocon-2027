@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NeuroConsciousness 2027//EN
+BEGIN:VEVENT
+UID:neuroconsciousness-2027@cns.iisc.ac.in
+DTSTAMP:20261224T000000Z
+DTSTART:20270109T033000Z
+DTEND:20270109T123000Z
+SUMMARY:NeuroConsciousness 2027: Perception as a Window into Consciousness
+LOCATION:Seminar Hall\, Centre for Neuroscience\, IISc
+END:VEVENT
+END:VCALENDAR
