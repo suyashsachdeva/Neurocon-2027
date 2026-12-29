@@ -27,42 +27,42 @@
 <text class="l" x="182.5" y="503" text-anchor="middle" font-size="22" fill="#4b5563">to 9:30 AM</text>
 <text class="r" x="325" y="466" font-size="27" font-weight="600" fill="#111827">Do monkeys see the way we do? Reflections on human and animal perception</text>
 <text x="325" y="504" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">SP Arun</tspan><tspan class="l" fill="#4b5563" dx="14">·  IISc Bangalore</tspan></text>
-<rect x="70" y="546" width="1360" height="110" rx="16" fill="#0f1b33" fill-opacity="0.045000000000000005" stroke="#4b5563" stroke-opacity="0.22" stroke-width="1.4"/>
-<path d="M86 546H295V656H86A16 16 0 0 1 70 640V562A16 16 0 0 1 86 546Z" fill="#0e7490" fill-opacity="0.1"/>
-<text class="r" x="182.5" y="597" text-anchor="middle" font-size="27" font-weight="800" fill="#0e6f8a">9:30 AM</text>
-<text class="l" x="182.5" y="629" text-anchor="middle" font-size="22" fill="#4b5563">to 10:00 AM</text>
-<text class="r" x="325" y="592" font-size="27" font-weight="600" fill="#111827">Epistemic humility in the face of anomalies in the scientific study of consciousness</text>
-<text x="325" y="630" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Kranti Saran</tspan><tspan class="l" fill="#4b5563" dx="14">·  Ashoka University</tspan></text>
-<rect x="70" y="672" width="1360" height="110" rx="16" fill="#0f1b33" fill-opacity="0.045000000000000005" stroke="#4b5563" stroke-opacity="0.22" stroke-width="1.4"/>
-<path d="M86 672H295V782H86A16 16 0 0 1 70 766V688A16 16 0 0 1 86 672Z" fill="#0e7490" fill-opacity="0.1"/>
-<text class="r" x="182.5" y="723" text-anchor="middle" font-size="27" font-weight="800" fill="#0e6f8a">10:00 AM</text>
-<text class="l" x="182.5" y="755" text-anchor="middle" font-size="22" fill="#4b5563">to 10:30 AM</text>
-<text class="r" x="325" y="718" font-size="27" font-weight="600" fill="#111827">Exploiting perception to avoid predation</text>
-<text x="325" y="756" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Ullasa Kodandaramaiah</tspan><tspan class="l" fill="#4b5563" dx="14">·  IISER Thiruvananthapuram</tspan></text>
-<path d="M70 828.1499999999999H503M997 828.1499999999999H1430" stroke="#4b5563" stroke-opacity=".45" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
-<g transform="translate(530.9609375,801.1499999999999) scale(0.750)"><path d="M12 26h32v14a12 12 0 0 1-12 12h-8a12 12 0 0 1-12-12z" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 30h3a7 7 0 0 1 0 14h-4" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 8c-3 4 3 7 0 11M28 6c-3 4 3 7 0 11M36 8c-3 4 3 7 0 11" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 58h44" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text class="r" x="595" y="838" font-size="27" font-weight="700" fill="#111827">Coffee Break</text>
-<text class="l" x="785" y="838" font-size="24" fill="#4b5563">10:30 - 11:00 AM</text>
-<rect x="70" y="880" width="1360" height="145" rx="16" fill="#0f1b33" fill-opacity="0.045000000000000005" stroke="#4b5563" stroke-opacity="0.22" stroke-width="1.4"/>
-<path d="M86 880H295V1025H86A16 16 0 0 1 70 1009V896A16 16 0 0 1 86 880Z" fill="#0e7490" fill-opacity="0.1"/>
-<text class="r" x="182.5" y="948" text-anchor="middle" font-size="27" font-weight="800" fill="#0e6f8a">11:00 AM</text>
-<text class="l" x="182.5" y="980" text-anchor="middle" font-size="22" fill="#4b5563">to 11:30 AM</text>
-<text class="r" x="325" y="926" font-size="27" font-weight="600" fill="#111827">What does it mean for a machine to see? Rethinking visual perception in the age of</text>
-<text class="r" x="325" y="960" font-size="27" font-weight="600" fill="#111827">multimodal LLMs</text>
-<text x="325" y="999" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Vineeth N Balasubramanian</tspan><tspan class="l" fill="#4b5563" dx="14">·  Microsoft, Bangalore</tspan></text>
-<rect x="70" y="1041" width="1360" height="145" rx="16" fill="#0f1b33" fill-opacity="0.045000000000000005" stroke="#4b5563" stroke-opacity="0.22" stroke-width="1.4"/>
-<path d="M86 1041H295V1185H86A16 16 0 0 1 70 1169V1057A16 16 0 0 1 86 1041Z" fill="#0e7490" fill-opacity="0.1"/>
-<text class="r" x="182.5" y="1109" text-anchor="middle" font-size="27" font-weight="800" fill="#0e6f8a">11:30 AM</text>
-<text class="l" x="182.5" y="1141" text-anchor="middle" font-size="22" fill="#4b5563">to 12:00 PM</text>
-<text class="r" x="325" y="1086" font-size="27" font-weight="600" fill="#111827">Seeing to read: Visual processing is a language-agnostic window into early reading</text>
-<text class="r" x="325" y="1121" font-size="27" font-weight="600" fill="#111827">development</text>
-<text x="325" y="1159" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Mahalakshmi Ramamurthy</tspan><tspan class="l" fill="#4b5563" dx="14">·  IIT Gandhinagar</tspan></text>
+<rect x="70" y="546" width="1360" height="145" rx="16" fill="#0f1b33" fill-opacity="0.045000000000000005" stroke="#4b5563" stroke-opacity="0.22" stroke-width="1.4"/>
+<path d="M86 546H295V691H86A16 16 0 0 1 70 675V562A16 16 0 0 1 86 546Z" fill="#0e7490" fill-opacity="0.1"/>
+<text class="r" x="182.5" y="614" text-anchor="middle" font-size="27" font-weight="800" fill="#0e6f8a">9:30 AM</text>
+<text class="l" x="182.5" y="646" text-anchor="middle" font-size="22" fill="#4b5563">to 10:00 AM</text>
+<text class="r" x="325" y="592" font-size="27" font-weight="600" fill="#111827">What does it mean for a machine to see? Rethinking visual perception in the age of</text>
+<text class="r" x="325" y="626" font-size="27" font-weight="600" fill="#111827">multimodal LLMs</text>
+<text x="325" y="665" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Vineeth N Balasubramanian</tspan><tspan class="l" fill="#4b5563" dx="14">·  Microsoft, Bangalore</tspan></text>
+<rect x="70" y="707" width="1360" height="110" rx="16" fill="#0f1b33" fill-opacity="0.045000000000000005" stroke="#4b5563" stroke-opacity="0.22" stroke-width="1.4"/>
+<path d="M86 707H295V817H86A16 16 0 0 1 70 801V723A16 16 0 0 1 86 707Z" fill="#0e7490" fill-opacity="0.1"/>
+<text class="r" x="182.5" y="758" text-anchor="middle" font-size="27" font-weight="800" fill="#0e6f8a">10:00 AM</text>
+<text class="l" x="182.5" y="790" text-anchor="middle" font-size="22" fill="#4b5563">to 10:30 AM</text>
+<text class="r" x="325" y="753" font-size="27" font-weight="600" fill="#111827">Exploiting perception to avoid predation</text>
+<text x="325" y="791" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Ullasa Kodandaramaiah</tspan><tspan class="l" fill="#4b5563" dx="14">·  IISER Thiruvananthapuram</tspan></text>
+<path d="M70 863.15H503M997 863.15H1430" stroke="#4b5563" stroke-opacity=".45" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
+<g transform="translate(530.9609375,836.15) scale(0.750)"><path d="M12 26h32v14a12 12 0 0 1-12 12h-8a12 12 0 0 1-12-12z" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 30h3a7 7 0 0 1 0 14h-4" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 8c-3 4 3 7 0 11M28 6c-3 4 3 7 0 11M36 8c-3 4 3 7 0 11" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 58h44" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text class="r" x="595" y="873" font-size="27" font-weight="700" fill="#111827">Coffee Break</text>
+<text class="l" x="785" y="873" font-size="24" fill="#4b5563">10:30 - 11:00 AM</text>
+<rect x="70" y="915" width="1360" height="145" rx="16" fill="#0f1b33" fill-opacity="0.045000000000000005" stroke="#4b5563" stroke-opacity="0.22" stroke-width="1.4"/>
+<path d="M86 915H295V1060H86A16 16 0 0 1 70 1044V931A16 16 0 0 1 86 915Z" fill="#0e7490" fill-opacity="0.1"/>
+<text class="r" x="182.5" y="983" text-anchor="middle" font-size="27" font-weight="800" fill="#0e6f8a">11:00 AM</text>
+<text class="l" x="182.5" y="1015" text-anchor="middle" font-size="22" fill="#4b5563">to 11:30 AM</text>
+<text class="r" x="325" y="960" font-size="27" font-weight="600" fill="#111827">Seeing to read: Visual processing is a language-agnostic window into early reading</text>
+<text class="r" x="325" y="995" font-size="27" font-weight="600" fill="#111827">development</text>
+<text x="325" y="1033" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Mahalakshmi Ramamurthy</tspan><tspan class="l" fill="#4b5563" dx="14">·  IIT Gandhinagar</tspan></text>
+<rect x="70" y="1076" width="1360" height="110" rx="16" fill="#0f1b33" fill-opacity="0.045000000000000005" stroke="#4b5563" stroke-opacity="0.22" stroke-width="1.4"/>
+<path d="M86 1076H295V1186H86A16 16 0 0 1 70 1170V1092A16 16 0 0 1 86 1076Z" fill="#0e7490" fill-opacity="0.1"/>
+<text class="r" x="182.5" y="1127" text-anchor="middle" font-size="27" font-weight="800" fill="#0e6f8a">11:30 AM</text>
+<text class="l" x="182.5" y="1159" text-anchor="middle" font-size="22" fill="#4b5563">to 12:00 PM</text>
+<text class="r" x="325" y="1122" font-size="27" font-weight="600" fill="#111827">Attention and gradedness of consciousness</text>
+<text x="325" y="1160" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Narayanan Srinivasan</tspan><tspan class="l" fill="#4b5563" dx="14">·  IIT Kanpur</tspan></text>
 <rect x="70" y="1201" width="1360" height="110" rx="16" fill="#0f1b33" fill-opacity="0.045000000000000005" stroke="#4b5563" stroke-opacity="0.22" stroke-width="1.4"/>
 <path d="M86 1201H295V1311H86A16 16 0 0 1 70 1295V1217A16 16 0 0 1 86 1201Z" fill="#0e7490" fill-opacity="0.1"/>
 <text class="r" x="182.5" y="1252" text-anchor="middle" font-size="27" font-weight="800" fill="#0e6f8a">12:00 PM</text>
 <text class="l" x="182.5" y="1284" text-anchor="middle" font-size="22" fill="#4b5563">to 12:30 PM</text>
-<text class="r" x="325" y="1247" font-size="27" font-weight="600" fill="#111827">Attention and gradedness of consciousness</text>
-<text x="325" y="1285" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Narayanan Srinivasan</tspan><tspan class="l" fill="#4b5563" dx="14">·  IIT Kanpur</tspan></text>
+<text class="r" x="325" y="1247" font-size="27" font-weight="600" fill="#111827">Epistemic humility in the face of anomalies in the scientific study of consciousness</text>
+<text x="325" y="1285" font-size="24"><tspan class="r" font-weight="700" fill="#0e6f8a">Kranti Saran</tspan><tspan class="l" fill="#4b5563" dx="14">·  Ashoka University</tspan></text>
 <path d="M70 1357.4199999999998H554M946 1357.4199999999998H1430" stroke="#4b5563" stroke-opacity=".45" stroke-width="2" stroke-dasharray="3 9" stroke-linecap="round"/>
 <g transform="translate(581.59375,1330.4199999999998) scale(0.750)"><circle cx="32" cy="34" r="15" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="32" cy="34" r="9" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6"/><path d="M7 12v10a4 4 0 0 0 8 0V12M11 12v44" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M57 12c-6 3-7 12-7 20h7M57 12v44" stroke="#0e7490" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text class="r" x="646" y="1367" font-size="27" font-weight="700" fill="#111827">Lunch</text>
