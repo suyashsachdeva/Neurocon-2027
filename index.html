@@ -195,8 +195,10 @@ dialog .bar div{flex:1}dialog{height:auto;max-height:92vh}
   .hero .btn{flex:1 1 150px;padding-inline:10px}
 
   .people{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:24px}
-  .card{height:auto}
-  .flip .front,.on .back{position:relative;inset:auto}
+  /* an open card keeps a fixed height and scrolls its text, rather than growing to full length */
+  .card{height:auto;transition:height .45s cubic-bezier(.4,0,.2,1)}
+  .card.on{height:min(460px,70svh)}
+  .flip .front{position:relative;inset:auto}
   .on .front{position:absolute;inset:0}
   .front{padding:18px;display:grid;grid-template-columns:80px minmax(0,1fr);gap:0 16px;align-items:start}
   .front svg,.front img{width:80px;height:80px;margin:0}
@@ -206,8 +208,7 @@ dialog .bar div{flex:1}dialog{height:auto;max-height:92vh}
   .front time{position:static;display:block;font-size:15px}
   .front h3{margin-top:2px}
   .front .talk{font-size:16px}
-  .on .flip,.on .back{height:auto}
-  .read{overflow:visible;font-size:16px;line-height:1.6;padding-bottom:22px}
+  .read{overscroll-behavior:contain;font-size:16px;line-height:1.6;padding-bottom:22px}
   .read a{display:inline-block;padding-block:8px}
 
   .sheet{margin:24px -12px 0}
@@ -218,7 +219,7 @@ dialog .bar div{flex:1}dialog{height:auto;max-height:92vh}
   dialog{width:100vw;max-width:none;height:100dvh!important;max-height:none!important;border-radius:0}
   footer{padding-bottom:max(48px,env(safe-area-inset-bottom))}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flip{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flip,.card{transition:none}}
 @media print{header{position:static}nav,.acts{display:none}}
 </style>
 </head>
@@ -384,12 +385,38 @@ dialog .bar div{flex:1}dialog{height:auto;max-height:92vh}
 
   const cards = [...document.querySelectorAll('.card[id]')];
   const phone = matchMedia('(max-width:700px)');
+  const calm = matchMedia('(prefers-reduced-motion:reduce)');
   const flip = (card, on) => {
+    if (!phone.matches) {
+      turn(card, on);
+      card.querySelector(on ? '.read' : '.front button').focus({preventScroll: true});
+      return;
+    }
+    // On phones the card changes height as it turns: ease between the two heights
+    const from = card.offsetHeight;
+    card.style.height = '';
     turn(card, on);
+    const to = card.offsetHeight;
     card.querySelector(on ? '.read' : '.front button').focus({preventScroll: true});
-    // On phones an open card grows to its full text, so keep its top in view
-    const top = card.getBoundingClientRect().top;
-    if (phone.matches && (on || top < 70)) card.scrollIntoView({block: 'start'});
+    card.querySelector('.read').scrollTop = 0;
+    if (!calm.matches && from !== to) {
+      card.style.height = from + 'px';
+      card.offsetHeight;
+      card.style.height = to + 'px';
+      const done = e => {
+        if (e && (e.target !== card || e.propertyName !== 'height')) return;
+        clearTimeout(card.settle);
+        card.style.height = '';
+        card.removeEventListener('transitionend', done);
+      };
+      card.addEventListener('transitionend', done);
+      clearTimeout(card.settle);
+      card.settle = setTimeout(done, 700);
+    }
+    // Scroll only as far as needed to show the whole card below the sticky header
+    const top = card.getBoundingClientRect().top, head = 76;
+    const by = top < head ? top - head : Math.min(top + to - innerHeight + 12, top - head);
+    if (by > 0 || top < head) scrollBy({top: by, behavior: calm.matches ? 'auto' : 'smooth'});
   };
   const turn = (card, on) => {
     card.classList.toggle('on', on);
